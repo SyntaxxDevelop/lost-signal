@@ -8,10 +8,10 @@ name: "lost-signal"
 author: "Unknown"
 
 #the fully qualified main class of the mod
-main: "ls.LsMod.java"
+main: "ls.LsMod"
 
 #the mod description as seen in the mod dialog
-description: "A strange, unindexed planet file appeared deep inside the game directory under the name 'Sicnorp.' Attempting to load it causes immediate crashes and corrupted sector data. Play at your own risk."
+description: "A strange, unautorized planet file appeared deep inside the game import file under the name 'Sicnorp.' Attempting to load it causes immediate crashes and corrupted sector data. Play at your own risk. (THIS IS JUST FOR THE LORE)"
 
 #the mod version
 version: Unversioned (0.03 Devbuild)
