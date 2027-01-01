@@ -6,6 +6,8 @@ import arc.math.geom.Vec3;
 import mindustry.content.Planets;
 import mindustry.graphics.Shaders;
 import mindustry.graphics.g3d.HexMesh;
+import mindustry.graphics.g3d.HexSkyMesh;
+import mindustry.graphics.g3d.MultiMesh;
 import mindustry.graphics.g3d.HexMesher;
 import mindustry.type.Planet;
 
