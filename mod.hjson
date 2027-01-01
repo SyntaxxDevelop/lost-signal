@@ -5,16 +5,17 @@ displayName: "Mindustry: Lost signal"
 name: "lost-signal"
 
 #your name
-author: "Unknown"
+author: "author= TypeCmds-failed.exe"
 
 #the fully qualified main class of the mod
 main: "ls.LsMod"
 
 #the mod description as seen in the mod dialog
-description: "A strange, unautorized planet file appeared deep inside the game import file under the name 'Sicnorp.' Attempting to load it causes immediate crashes and corrupted sector data. Play at your own risk. (THIS IS JUST FOR THE LORE)"
+description: "A strange, unautorized planet file appeared deep inside the game import file under the name 'Sicnorp.' Attempting to load it causes immediate crashes and corrupted sector data. Play at your own risk.
+(Note: In future update. i will make the sicnorp campaign playable.)"
 
 #the mod version
-version: Unversioned (0.03 Devbuild)
+version: Unversioned-1.java
 
 #the minimum game build required to run this mod
 minGameVersion: 160.3
