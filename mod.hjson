@@ -1,20 +1,20 @@
 #the mod name as displayed in-game
-displayName: "Java Mod Template"
+displayName: "Mindustry: Lost signal"
 
 #the internal name of your mod
-name: "example-java-mod"
+name: "lost-signal"
 
 #your name
-author: "You"
+author: "Unknown"
 
 #the fully qualified main class of the mod
-main: "example.ExampleJavaMod"
+main: "ls.LsMod.java"
 
 #the mod description as seen in the mod dialog
-description: "A Mindustry Java mod template."
+description: "A strange, unindexed planet file appeared deep inside the game directory under the name 'Sicnorp.' Attempting to load it causes immediate crashes and corrupted sector data. Play at your own risk."
 
 #the mod version
-version: 1.0.0
+version: Unversioned (0.03 Devbuild)
 
 #the minimum game build required to run this mod
 minGameVersion: 160.3
