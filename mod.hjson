@@ -15,7 +15,7 @@ description: "A strange, unautorized planet file appeared deep inside the game i
 (Note: In future update. i will make the sicnorp campaign playable.)"
 
 #the mod version
-version: Unversioned-1.java
+version: 0.0.1
 
 #the minimum game build required to run this mod
 minGameVersion: 160.3
